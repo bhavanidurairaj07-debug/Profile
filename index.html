@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bhavani D – Software Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fb;--surface:#fff;--ink:#12203a;--muted:#55627a;--line:#d9e0ec;--accent:#2f5bea;--accent-soft:#e6ecfd;--warm:#e8961e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--surface:#16203a;--ink:#eef2fb;--muted:#a3afc7;--line:#2a3757;--accent:#7a9bff;--accent-soft:#1d2a52;--warm:#f2b24e}}
+:root[data-theme="dark"]{--bg:#0e1626;--surface:#16203a;--ink:#eef2fb;--muted:#a3afc7;--line:#2a3757;--accent:#7a9bff;--accent-soft:#1d2a52;--warm:#f2b24e}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:10px 16px;overflow-x:auto;align-items:center}
+nav b{font-family:"Space Grotesk",sans-serif;margin-right:auto;padding-right:16px;white-space:nowrap}
+nav a{white-space:nowrap;text-decoration:none;color:var(--muted);padding:6px 12px;border-radius:99px;font-size:14px}
+nav a:hover{background:var(--accent-soft);color:var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+main{max-width:980px;margin:0 auto;padding:0 20px 40px}
+section{padding:56px 0 8px}
+.hero{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:center;padding-top:48px}
+.photo{width:200px;height:200px;border-radius:28px;background:var(--accent);color:#fff;display:grid;place-items:center;font:700 64px "Space Grotesk",sans-serif;position:relative;overflow:hidden;box-shadow:10px 10px 0 var(--warm)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(34px,6vw,56px);letter-spacing:-.02em}
+.role{font:500 19px "Space Grotesk",sans-serif;color:var(--accent);margin:8px 0 14px}
+.hero p{color:var(--muted);max-width:60ch;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:500;border:1.5px solid var(--accent)}
+.btn.p{background:var(--accent);color:#fff}
+:root[data-theme="dark"] .btn.p{color:#0e1626}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.p{color:#0e1626}}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.stat{flex:1 1 150px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font:700 22px "Space Grotesk",sans-serif}
+.stat span{color:var(--muted);font-size:14px}
+h2{font-size:28px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--warm);box-shadow:0 0 0 5px var(--accent-soft)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.split{display:grid;gap:16px;grid-template-columns:1.2fr 1fr}
+.bar{margin-bottom:14px}
+.bar div{display:flex;justify-content:space-between;font-size:15px;margin-bottom:5px}
+.bar i{display:block;height:9px;border-radius:9px;background:var(--accent-soft);overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:var(--w);background:var(--accent);border-radius:9px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:6px 13px;border-radius:99px;background:var(--accent-soft);font-size:14px}
+.timeline{border-left:3px solid var(--accent);margin-left:6px;padding-left:22px}
+.item{position:relative;padding-bottom:22px}
+.item::before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--surface);border:3px solid var(--warm)}
+.item h3{font-size:18px}
+.item small{color:var(--muted)}
+.score{font:700 26px "Space Grotesk",sans-serif;color:var(--accent)}
+.cert{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.cert:last-child{border:0}
+.cert svg{flex:none}
+ul.plain{margin:0;padding-left:18px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 20px 40px}
+.theme{margin-left:8px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:5px 11px;cursor:pointer;font:inherit;font-size:14px}
+@media (max-width:720px){.hero{grid-template-columns:1fr;text-align:left}.photo{width:150px;height:150px;font-size:48px}.split{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+<b>Bhavani D</b>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
+<button class="theme" id="t" aria-label="Switch light or dark theme">Theme</button>
+</nav>
+<main>
+
+<section id="about" class="hero">
+<div class="photo" aria-label="Photo of Bhavani D">BD<img src="photo.jpg" alt="Bhavani D" onerror="this.remove()"></div>
+<div>
+<h1>Bhavani D</h1>
+<div class="role">Software Developer · MCA Final-Year Student</div>
+<p>I build practical software and automation. As a final-year MCA student with hands-on Robotic Process Automation experience in UiPath, I am looking for a software developer role at an IT company where I can write reliable code, work with data, and keep learning on a strong team.</p>
+<div class="btns"><a class="btn p" href="#contact">Contact me</a><a class="btn" href="Bhavani_Resume.pdf" download>Download resume</a></div>
+</div>
+</section>
+<div class="stats">
+<div class="stat"><b>81%</b><span>BCA, 2025</span></div>
+<div class="stat"><b>RPA</b><span>UiPath internship completed</span></div>
+<div class="stat"><b>4+</b><span>Programming languages</span></div>
+<div class="stat"><b>5+</b><span>Certifications</span></div>
+</div>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="split">
+<div class="card">
+<div class="bar"><div><span>Python</span><span>Strong</span></div><i style="--w:80%"></i></div>
+<div class="bar"><div><span>SQL &amp; Data Analytics</span><span>Strong</span></div><i style="--w:75%"></i></div>
+<div class="bar"><div><span>UiPath / RPA</span><span>Strong</span></div><i style="--w:80%"></i></div>
+<div class="bar"><div><span>C / C++</span><span>Good</span></div><i style="--w:70%"></i></div>
+<div class="bar"><div><span>HTML</span><span>Good</span></div><i style="--w:70%"></i></div>
+<div class="bar" style="margin:0"><div><span>MS Excel</span><span>Good</span></div><i style="--w:78%"></i></div>
+</div>
+<div class="card">
+<h3 style="margin-bottom:14px">Technical skills</h3>
+<div class="tags" style="margin-bottom:22px"><span class="tag">UiPath Studio</span><span class="tag">Robotic Process Automation</span><span class="tag">MS Excel</span><span class="tag">MS Word</span><span class="tag">PowerPoint</span><span class="tag">Basic Data Analytics</span></div>
+<h3 style="margin-bottom:14px">Languages &amp; web</h3>
+<div class="tags"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">HTML</span></div>
+</div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3 style="margin-bottom:14px">Soft skills</h3>
+<div class="tags"><span class="tag">Communication</span><span class="tag">Teamwork</span><span class="tag">Problem solving</span><span class="tag">Time management</span></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Academic details</h2>
+<div class="timeline">
+<div class="item"><h3>Master of Computer Applications (MCA)</h3><small>Jamal Mohammed College · Pursuing</small></div>
+<div class="item"><h3>Bachelor of Computer Applications (BCA)</h3><small>Jamal Mohammed College · 2025</small><div class="score">81%</div></div>
+<div class="item"><h3>Higher Secondary (12th)</h3><small>Punitha Arokia Annai Higher Secondary School · 2022</small><div class="score">75%</div></div>
+<div class="item"><h3>Secondary School (10th)</h3><small>Punitha Arokia Annai Higher Secondary School · 2020</small><div class="score">60%</div></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Internship &amp; training</h2>
+<div class="grid">
+<div class="card"><h3>RPA intern, UiPath</h3><p style="color:var(--muted);margin:8px 0 0">Completed an internship in Robotic Process Automation using UiPath Studio, automating repetitive business tasks.</p></div>
+<div class="card"><h3>Data analytics training</h3><p style="color:var(--muted);margin:8px 0 0">Currently training in data analytics and related technologies.</p></div>
+</div>
+</section>
+
+<section id="workshop">
+<h2>Workshops &amp; conferences</h2>
+<div class="grid">
+<div class="card"><h3>International conference</h3><p style="color:var(--muted);margin:8px 0 0">Attended and gained exposure to current research trends and technical discussions.</p></div>
+<div class="card"><h3>Research paper presentation</h3><p style="color:var(--muted);margin:8px 0 0">Presented a research paper, building research, analytical and presentation skills.</p></div>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications</h2>
+<div class="card">
+<div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="15" cy="12" r="8"/><path d="M10 19l-2 8 7-4 7 4-2-8"/></svg><div><b>Robotic Process Automation using UiPath</b></div></div>
+<div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="15" cy="12" r="8"/><path d="M10 19l-2 8 7-4 7 4-2-8"/></svg><div><b>Front End Development: HTML</b><br><small style="color:var(--muted)">Great Learning</small></div></div>
+<div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="15" cy="12" r="8"/><path d="M10 19l-2 8 7-4 7 4-2-8"/></svg><div><b>Python for Data Science</b><br><small style="color:var(--muted)">NPTEL</small></div></div>
+<div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="15" cy="12" r="8"/><path d="M10 19l-2 8 7-4 7 4-2-8"/></svg><div><b>MongoDB Basics for Students</b></div></div>
+<div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="15" cy="12" r="8"/><path d="M10 19l-2 8 7-4 7 4-2-8"/></svg><div><b>Typewriting, Grade I</b></div></div>
+</div>
+</section>
+
+<section id="hobbies">
+<h2>Hobbies</h2>
+<div class="card"><div class="tags"><span class="tag">Learning new technologies</span><span class="tag">Automation projects</span><span class="tag">Reading</span></div></div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p style="margin-top:0">I am open to software developer roles. Let’s talk.</p>
+<div class="btns"><a class="btn p" href="mailto:bhavanidurairaj07@gmail.com">bhavanidurairaj07@gmail.com</a><a class="btn" href="tel:+917530056108">+91 75300 56108</a></div>
+</div>
+</section>
+</main>
+<footer>© 2026 Bhavani D</footer>
+<script>
+var r=document.documentElement;
+document.getElementById("t").onclick=function(){var d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+</script>
+</body>
+</html>
